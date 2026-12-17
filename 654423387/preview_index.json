@@ -1,7 +1,7 @@
 {
   "qq_number": "3234044944",
   "group_number": "654423387",
-  "updated_at": "2026-12-17T05:17:00+00:00",
+  "updated_at": "2026-12-17T05:17:10+00:00",
   "skins": [
     {
       "name": "名字不建议加多余的符号",
@@ -23,6 +23,13 @@
       "thumb": "雎鸠の愿悲伤化作美丽之物(闷).bds_py_26_light_thumb.png",
       "full": "雎鸠の愿悲伤化作美丽之物(闷).bds_py_26_light_thumb.png",
       "file_id": "asset_12383968edfb4beaba76c2ceb647cc42"
+    },
+    {
+      "name": "名字不建议加多余的符号",
+      "file": "雎鸠の愿悲伤化作美丽之物(闷).bdi",
+      "thumb": "雎鸠の愿悲伤化作美丽之物(闷).bdi_py_26_light_thumb.png",
+      "full": "雎鸠の愿悲伤化作美丽之物(闷).bdi_py_26_light_thumb.png",
+      "file_id": "asset_2dda62afc62a4ecebb9f85ccb8e44f25"
     }
   ]
 }
